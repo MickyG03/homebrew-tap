@@ -1,25 +1,25 @@
 class ArcCli < Formula
   desc "arc: local agent for coordinating coding agents and sharing team memory"
   homepage "https://getarc.dev"
-  version "0.2.15"
+  version "0.2.16"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.15/arc-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "4e97e009e5972d7b64efcba2097dc8476d1396529bb7d1d01020009513d4ca34"
+      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.16/arc-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "bf31cc4c2c9f66c35962671f4510523f8352ce6aae1e1225241c88b79c1620c9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.15/arc-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "359843cd89abac60de947a913fbcd7e1ffcbeb8df447b1e45395b5a38aaecbe4"
+      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.16/arc-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "5222de10733ee96d1bd75d4eabfc6e9ad3506fda387037d79a63167407b0f479"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.15/arc-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "affdfd9d7af5ed099c70589628b155a58cad3842fda6478b5a1257e0abd6ba4f"
+      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.16/arc-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "be40855f543c918f7cfdfa43d8647745d818c781d8eceed56531adf78aa0aec4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.15/arc-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4bdbe48e679f61fc22bfc50538eed9d59c2c5f683f247cb77234b3cd1b66866e"
+      url "https://github.com/MickyG03/arc-releases/releases/download/v0.2.16/arc-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3535a6d9c6fc20415299fb3a473f36d4573c3db1130fd0974866efbc731d4ab8"
     end
   end
   license "UNLICENSED"
